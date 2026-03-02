@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Seraphine - Divine Glow</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h1 class="logo">Seraphine</h1>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h2>Reveal Your Divine Glow</h2>
+        <p>Luxury skincare crafted for radiant, confident beauty.</p>
+        <button onclick="shopNow()">Shop Now</button>
+    </div>
+</section>
+
+<section id="products" class="products">
+    <h2>Our Bestsellers</h2>
+    <div class="product-grid">
+        <div class="product-card">
+            <img src="https://via.placeholder.com/250" alt="Glow Serum">
+            <h3>Radiance Serum</h3>
+            <p>$29.99</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://via.placeholder.com/250" alt="Face Cream">
+            <h3>Hydra Cream</h3>
+            <p>$24.99</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://via.placeholder.com/250" alt="Cleanser">
+            <h3>Gentle Cleanser</h3>
+            <p>$19.99</p>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="about">
+    <h2>About Seraphine</h2>
+    <p>
+        Seraphine blends nature and science to create luxurious skincare
+        products that enhance your natural beauty and leave your skin glowing.
+    </p>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form onsubmit="submitForm(event)">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Seraphine - Divine Glow. All Rights Reserved.</p>
+</footer>
+
+<script src="./script.js"></script>
+</body>
+</html>
